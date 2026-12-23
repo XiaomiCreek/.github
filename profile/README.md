@@ -27,6 +27,7 @@ Note: This is an actively maintained Xiaomi Creek organization for POCO M7 4G / 
 
   | ROM                    | Version | Maintainer                            | Status     | Download |
   | :--------------------: | :-----: | :-----------------------------------: | :--------: | :-: |
+  | **EvolutionX**         | `A17`   | [Abdul Samad](https://t.me/nuruszama) | Maintained |  <a href="https://sourceforge.net/projects/xiaomicreek/files/17/EvolutionX/">SourceForge</a> |
   | **CloverProject**      | `A17`   | [Koneko](https://t.me/Koneko_dev)     | Maintained |  <a href="https://sourceforge.net/projects/xiaomicreek/files/17/CloverProject/">SourceForge</a> |
   | **LineageOS**          | `A17`   | [Lucy](https://t.me/Lufrz)            | Maintained |  <a href="https://sourceforge.net/projects/xiaomicreek/files/17/LineageOS/">SourceForge</a> |
   | **PixelOS**            | `A17`   | [Koneko](https://t.me/Koneko_dev)     | Maintained |  <a href="https://sourceforge.net/projects/xiaomicreek/files/17/PixelOS/">SourceForge</a> |
