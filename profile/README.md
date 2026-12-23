@@ -7,9 +7,9 @@
 Note: This is an actively maintained Xiaomi Creek organization for POCO M7 4G / Redmi 15 4G custom ROM bringup, device tree.
 
 <p align="center">
-  <a href="https://t.me/LineageOS_creek"><img src="https://img.shields.io/badge/Telegram-Chat-01A9E0?style=flat-square&logo=telegram&logoColor=white"/></a>
-  <a href="https://t.me/los_creek"><img src="https://img.shields.io/badge/Telegram-Channel-01A9E0?style=flat-square&logo=telegram&logoColor=white"/></a>
-  <a href="https://github.com/XiaomiCreek/android_device_xiaomi_creek/commits/lineage-23.2"><img src="https://img.shields.io/github/last-commit/XiaomiCreek/android_device_xiaomi_creek/lineage-23.2?style=flat-square&color=00D4AA&label=Last+Commit"/></a>
+  <a href="https://t.me/creekglobal"><img src="https://img.shields.io/badge/Telegram-Chat-01A9E0?style=flat-square&logo=telegram&logoColor=white"/></a>
+  <a href="https://t.me/creekglobal_updates"><img src="https://img.shields.io/badge/Telegram-Channel-01A9E0?style=flat-square&logo=telegram&logoColor=white"/></a>
+  <a href="https://github.com/XiaomiCreek/android_device_xiaomi_creek/commits/cnb"><img src="https://img.shields.io/github/last-commit/XiaomiCreek/android_device_xiaomi_creek/cnb?style=flat-square&color=00D4AA&label=Last+Commit"/></a>
   <img src="https://komarev.com/ghpvc/?username=XiaomiCreek&style=flat-square&color=6C63FF&label=README+Views"/>
 </p>
 
